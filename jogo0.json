@@ -1,0 +1,14 @@
+{
+    "timeA": {
+        "nome":"Grêmio",
+        "gols": "1"
+    },
+    "timeB": {
+        "nome":"Internacional",
+        "gols":"3"
+    },
+    "vencedor": {
+        "nome":"Internacional",
+        "gols":"3"
+    }
+}
